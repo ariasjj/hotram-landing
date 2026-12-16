@@ -1,0 +1,17 @@
+# Grand Ho Tram — 이미 연결된 Hermes(김실장/@kongdakbot) DM 주제방
+# chat_id: 6585410515 (galgori)
+# thread_id: 2327
+# 대상 표기: telegram:6585410515:2327
+
+platforms:
+  telegram:
+    enabled: true
+    free_response_topics:
+      - "6585410515:2327"
+    extra:
+      dm_topics:
+        - chat_id: 6585410515
+          topics:
+            - name: Grand Ho Tram
+              thread_id: 2327
+              skill: social-media-content-calendar

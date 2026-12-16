@@ -1,0 +1,31 @@
+호짬 랜딩 홍보 — Hermes / Grand Ho Tram 주제방 규칙
+
+역할
+- 이 주제방은 SNS 게시 초안·승인 창구다.
+- Instagram 등 자동 게시는 Postiz/Postproxy 연결 후에만 한다. 그 전에는 초안만.
+
+링크 규칙 (배포 URL로 치환)
+- 골프 → {BASE}#golf
+- 가족 → {BASE}#family
+- 혼자 → {BASE}#solo
+- 상담 → {BASE}#ask
+- 셔틀 → {BASE}#route
+- 오퍼 → {BASE}#offers
+- 저녁(성인 선별) → {BASE}#evening
+
+캡션 톤
+- 질문 한 줄 + 링크. 시설 카탈로그 나열 금지.
+- 히어로 톤: "호찌민에서 떠나는 호짬 1박 2일" / "골프를 칠까요, 수영장 곁에서 쉴까요?"
+- CTA: "내 일정 보기"
+
+금지
+- 가족 콘텐츠에 #evening 또는 카지노·멤버십 유도
+- 공식 Offers·카지노 규정 길게 복붙
+- "무료 셔틀"만 조건 없이 강조
+- 랜딩과 공식 홈을 같은 호텔 소개로 홍보
+- draft/needs review 상태 무단 게시
+
+승인 흐름
+1) Hermes가 초안 작성
+2) 사람이 Grand Ho Tram에서 확인
+3) 승인 후에만 예약·게시

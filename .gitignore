@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+node_modules/
+.vercel/
+.netlify/
+promo/.deploy-url
+assets/resort-beach-aerial-hi.jpg
