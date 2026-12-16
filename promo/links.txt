@@ -1,0 +1,14 @@
+# 호짬 랜딩 SNS 딥링크 (배포 URL)
+# BASE = https://ariasjj.github.io/hotram-landing/
+
+BASE=https://ariasjj.github.io/hotram-landing/
+
+golf=https://ariasjj.github.io/hotram-landing/#golf
+family=https://ariasjj.github.io/hotram-landing/#family
+solo=https://ariasjj.github.io/hotram-landing/#solo
+ask=https://ariasjj.github.io/hotram-landing/#ask
+
+# 추가 구간
+route=https://ariasjj.github.io/hotram-landing/#route
+offers=https://ariasjj.github.io/hotram-landing/#offers
+evening=https://ariasjj.github.io/hotram-landing/#evening

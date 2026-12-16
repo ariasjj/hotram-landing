@@ -1,0 +1,24 @@
+주 2~3회 SNS 게시 + 성과 기록
+
+원칙
+- 조회수보다: 링크 클릭 → 상담(QR/전화) → 방문 확정
+- 게시물마다 다른 입구 (#golf / #family / #solo)
+- 마지막은 항상 #ask
+- 가족 콘텐츠에 #evening 금지
+
+이번 주 예시 (content-cadence.csv 참고)
+1. 화 — 골프 숏츠/사진 + #golf
+2. 목 — 가족·수영장 + #family (카카오)
+3. 토 — 혼자 쉬는 주말 + #solo (Zalo)
+
+기록 방법
+1. content-cadence.csv 에 posted=yes 로 바꿈
+2. 링크 클릭 / 상담 / 방문만 숫자로 적음
+3. 문의가 온 주제를 다음 주에 비중 늘림
+
+2주마다
+- #offers 제목·확인일만 점검
+
+Hermes (Grand Ho Tram)
+- 초안만 받고 승인 후 게시
+- 대상: telegram:6585410515:2327 (@kongdakbot)

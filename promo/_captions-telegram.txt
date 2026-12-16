@@ -1,0 +1,18 @@
+호짬 랜딩 배포·캡션 초안 (승인 전)
+
+BASE: https://ariasjj.github.io/hotram-landing/
+
+1) 골프
+호찌민에서 떠나는 호짬 1박 2일, 골프를 칠까요?
+https://ariasjj.github.io/hotram-landing/#golf
+
+2) 가족
+아이와 수영장 곁에서 쉴까요, 아니면 바닷바람만 맞을까요?
+https://ariasjj.github.io/hotram-landing/#family
+
+3) 혼자
+혼자 쉬는 주말, 호짬에서 하루를 어떻게 보내면 좋을까요?
+https://ariasjj.github.io/hotram-landing/#solo
+
+상담: https://ariasjj.github.io/hotram-landing/#ask
+상태: draft — 승인 후에만 게시

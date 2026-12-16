@@ -7,4 +7,6 @@ node_modules/
 .vercel/
 .netlify/
 promo/.deploy-url
+promo/_ping.txt
+_deploy/
 assets/resort-beach-aerial-hi.jpg

@@ -4,14 +4,15 @@
 - 이 주제방은 SNS 게시 초안·승인 창구다.
 - Instagram 등 자동 게시는 Postiz/Postproxy 연결 후에만 한다. 그 전에는 초안만.
 
-링크 규칙 (배포 URL로 치환)
-- 골프 → {BASE}#golf
-- 가족 → {BASE}#family
-- 혼자 → {BASE}#solo
-- 상담 → {BASE}#ask
-- 셔틀 → {BASE}#route
-- 오퍼 → {BASE}#offers
-- 저녁(성인 선별) → {BASE}#evening
+링크 규칙 (BASE 확정)
+BASE = https://ariasjj.github.io/hotram-landing/
+- 골프 → https://ariasjj.github.io/hotram-landing/#golf
+- 가족 → https://ariasjj.github.io/hotram-landing/#family
+- 혼자 → https://ariasjj.github.io/hotram-landing/#solo
+- 상담 → https://ariasjj.github.io/hotram-landing/#ask
+- 셔틀 → https://ariasjj.github.io/hotram-landing/#route
+- 오퍼 → https://ariasjj.github.io/hotram-landing/#offers
+- 저녁(성인 선별) → https://ariasjj.github.io/hotram-landing/#evening
 
 캡션 톤
 - 질문 한 줄 + 링크. 시설 카탈로그 나열 금지.
