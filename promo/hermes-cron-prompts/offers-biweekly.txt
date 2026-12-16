@@ -1,0 +1,11 @@
+호짬 랜딩 #offers 점검이다.
+
+1) https://www.grandhotram.com 공식 Offers(또는 Latest Offers)를 확인한다.
+2) 우리 랜딩 https://ariasjj.github.io/hotram-landing/#offers 에 맞춰, 제목 목록과 확인일만 짧게 보고한다.
+3) 공식 문장·규정·가격표를 복붙하지 않는다.
+4) SNS 게시는 하지 않는다. Grand Ho Tram에 보고만 한다.
+
+형식:
+- 확인일: YYYY-MM-DD
+- 공식에서 본 오퍼 제목 N개 (제목만)
+- 우리 페이지 수정 필요 여부: 예/아니오 + 한 줄 이유

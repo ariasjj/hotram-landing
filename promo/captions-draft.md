@@ -1,7 +1,7 @@
 # 호짬 랜딩 캡션 초안 3개 (승인 전 · 게시 금지)
 
 BASE: https://ariasjj.github.io/hotram-landing/  
-상태: draft — Grand Ho Tram에서 확인 후 승인될 때만 게시
+상태: draft — Grand Ho Tram에 승인 요청 전송됨 (메시지 확인 후 `1번 승인` 등으로 답장)
 
 ---
 

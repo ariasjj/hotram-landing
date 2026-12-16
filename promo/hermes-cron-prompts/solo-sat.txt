@@ -1,0 +1,9 @@
+호짬 랜딩 홍보 작업이다. Grand Ho Tram 승인용 초안만 작성한다. SNS에 직접 게시하지 않는다.
+
+주제: 혼자 쉬는 주말
+링크만 사용: https://ariasjj.github.io/hotram-landing/#solo
+상담 링크도 끝에 포함: https://ariasjj.github.io/hotram-landing/#ask
+톤: 질문 한 줄 + CTA "내 일정 보기".
+금지: evening, 카지노, 멤버십, Offers 복붙.
+
+한국어 캡션 1개만 출력하고, 맨 아래에 상태: draft 라고 적어라.
